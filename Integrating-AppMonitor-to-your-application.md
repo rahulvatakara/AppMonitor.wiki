@@ -1,4 +1,4 @@
-## Integrating AppMonitor to your application
+## Installation
 You can install AppMonitor to your projects in two ways
 ### Instalation using  CocoaPods (Recommented)
 [CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects. You can install it with the following command:
